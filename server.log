@@ -1,0 +1,9 @@
+nohup: ignoring input
+[2026-04-05 10:26:20 +0000] [3902] [INFO] Starting gunicorn 25.3.0
+[2026-04-05 10:26:20 +0000] [3902] [INFO] Listening at: http://0.0.0.0:8888 (3902)
+[2026-04-05 10:26:20 +0000] [3902] [INFO] Using worker: uvicorn.workers.UvicornWorker
+[2026-04-05 10:26:20 +0000] [3906] [INFO] Booting worker with pid: 3906
+[2026-04-05 10:26:20 +0000] [3902] [INFO] Control socket listening at /home/nishmitha0126/.gunicorn/gunicorn.ctl
+[2026-04-05 10:26:22 +0000] [3906] [INFO] Started server process [3906]
+[2026-04-05 10:26:22 +0000] [3906] [INFO] Waiting for application startup.
+[2026-04-05 10:26:22 +0000] [3906] [INFO] Application startup complete.

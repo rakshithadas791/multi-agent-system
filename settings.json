@@ -1,0 +1,38 @@
+{
+  "mcpServers": {
+    "google-tasks": {
+      "command": "npx",
+      "args": ["-y", "@google/mcp-server-tasks"],
+      "env": { "GOOGLE_OAUTH_TOKEN": "${GOOGLE_TOKEN}" }
+    },
+    "google-calendar": {
+      "command": "npx",
+      "args": ["-y", "@google/mcp-server-calendar"],
+      "env": { "GOOGLE_OAUTH_TOKEN": "${GOOGLE_TOKEN}" }
+    },
+    "google-drive": {
+      "command": "npx",
+      "args": ["-y", "@google/mcp-server-drive"],
+      "env": { "GOOGLE_OAUTH_TOKEN": "${GOOGLE_TOKEN}" }
+    },
+    "web-search": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-brave-search"],
+      "env": { "BRAVE_API_KEY": "${BRAVE_KEY}" }
+    },
+    "firestore": {
+      "command": "npx",
+      "args": ["-y", "@google/mcp-server-firestore"],
+      "env": { "PROJECT_ID": "${GCP_PROJECT}" }
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": { "GITHUB_TOKEN": "${GITHUB_TOKEN}" }
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "."]
+    }
+  }
+}
